@@ -4,3 +4,9 @@
 # OS
 .DS_Store
 Thumbs.db
+
+# DOCS word
+Documentation.docx
+*.docx
+~$*.docx
+

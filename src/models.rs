@@ -24,6 +24,14 @@ pub struct Reservation {
     pub status: ReservationStatus,
 }
 
+#[derive(Debug, Clone)]
+pub struct ReservationRequest {
+    pub user: User,
+    pub time_slot: TimeSlot,
+    pub activity: String,
+    pub attendees: u32,
+}
+
 #[derive(Debug, Clone, PartialEq)]
 pub enum ReservationStatus {
     Pending,
